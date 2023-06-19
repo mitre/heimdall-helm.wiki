@@ -1,1 +1,6 @@
 Welcome to the heimdall2-helm wiki!
+
+---
+|Content|Description |
+|-------|------------|
+|[How to use a branch](https://github.com/mitre/heimdall2-helm/wiki/Using-a-branch-of-the-helm-chart)|Instructions for installing a branch of the heimdall helm chart|
