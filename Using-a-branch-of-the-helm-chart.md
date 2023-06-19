@@ -1,8 +1,8 @@
-1. Make sure you have the latest local updates to the repo using `git pull`.
+1. Make sure you have the latest local updates to the repo using `git pull`
 2. Make sure you have helm 3 installed as a command line utility tool on your machine. https://helm.sh/docs/intro/install/
-3. Change to the heimdall2 folder inside the repository using `cd heimdall2`.
-4. Create a helm package using `helm package .`.
-5. Create an index.yaml file using `helm repo index .`.
+3. Change to the heimdall2 folder inside the repository using `cd heimdall2`
+4. Create a helm package using `helm package .`
+5. Create an index.yaml file using `helm repo index .`
 6. Add, commit, and push these new files to your branch. _Note: These files should not be committed to main because there is a workflow to handle creating this package for the main branch. If creating a PR for this branch, remove the package and index files prior to merging to main._
 
 
