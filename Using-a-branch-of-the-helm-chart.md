@@ -1,3 +1,4 @@
+There may be a situation where you want to install a branch of the heimdall helm chart for testing or a different local configuration or so on. Below is one way it could be done.
 1. Make sure you have the latest local updates to the repo using `git pull`
 2. Make sure you have helm 3 installed as a command line utility tool on your machine. https://helm.sh/docs/intro/install/
 3. Change to the heimdall2 folder inside the repository using `cd heimdall2`
