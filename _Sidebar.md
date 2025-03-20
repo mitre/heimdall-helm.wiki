@@ -13,5 +13,5 @@ _**Helm (3) Chart for Heimdall**_
 ## Common Instructions
 * [Home](https://github.com/mitre/heimdall2-helm/wiki)
 * [How to release](https://github.com/mitre/heimdall2-helm/wiki/How-to-release)
-* [Environment Variables Configuration](https://github.com/mitre/heimdall2/wiki/Environment-Variables-Configuration)
+* [Environment Variables Configuration](https://github.com/mitre/heimdall2/wiki/Environment-Variables-Configuration#external-interfaces)
 * [Using a branch of the helm chart](https://github.com/mitre/heimdall2-helm/wiki/Using-a-branch-of-the-helm-chart)
