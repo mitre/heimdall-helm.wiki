@@ -112,6 +112,11 @@ Packaging a Helm chart into a `.tgz` file is useful for portability and sharing 
    - `--namespace heimdall`: Specifies the namespace for the release.
    - `-f heimdall2/values.yaml`: Specifies the values file for configuration.
 
+6. **Check Pod Deployments:**
+   
+   ```bash
+   kubectl get pods -n heimdall
+   ```
 ---
 
 ## Making Edits to a Packaged Helm Chart
